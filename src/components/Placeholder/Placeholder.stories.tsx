@@ -52,7 +52,7 @@ const meta = {
   },
   /* По умолчанию включены `icon`, `caption` и `button-1` — профиль `placeholder.md`. */
   args: {
-    size: 'l',
+    size: 'mobile',
     icon: true,
     captionOn: true,
     'button-1': true,
@@ -68,7 +68,7 @@ export default meta
 type Story = StoryObj<typeof meta>
 
 function Demo({ icon, type, captionOn, width = 360, ...args }: DemoArgs) {
-  const button = (on: boolean | undefined, view: 'normal-contrast' | 'flat-secondary', content: string) =>
+  const button = (on: boolean | undefined, view: 'outlined-action' | 'flat-secondary', content: string) =>
     on ? (
       <Button view={view} size="l" startIcon={<Icon data={ArrowRotateLeft} />} content={content} />
     ) : undefined
@@ -80,7 +80,7 @@ function Demo({ icon, type, captionOn, width = 360, ...args }: DemoArgs) {
         picture={icon ? type : undefined}
         title={args.title}
         caption={captionOn ? args.caption : undefined}
-        button1={button(args['button-1'], 'normal-contrast', 'Первое действие')}
+        button1={button(args['button-1'], 'outlined-action', 'Первое действие')}
         button2={button(args['button-2'], 'flat-secondary', 'Второе действие')}
         button3={button(args['button-3'], 'flat-secondary', 'Третье действие')}
       />

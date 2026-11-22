@@ -480,7 +480,7 @@
 /* Цвета — коллекция Color Styles, режим Light HC, 145 переменных */
 [data-theme="light-hc"] {
   --w-branding-base-background: #ffffff;
-  --w-branding-base-background-secondary: #fafafa;
+  --w-branding-base-background-secondary: #f2f2f2;
   --w-branding-base-brand: #fc5f2b;
   --w-branding-base-brand-hover: #e6582a;
   --w-branding-base-selection: rgba(252, 95, 43, 0.15);

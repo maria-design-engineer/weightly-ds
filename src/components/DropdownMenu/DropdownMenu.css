@@ -146,6 +146,11 @@
   color: var(--w-text-secondary);
 }
 
+.w-dropdown-menu__item_danger .w-dropdown-menu__icon,
+.w-dropdown-menu__item:disabled .w-dropdown-menu__icon {
+  color: inherit;
+}
+
 .w-dropdown-menu__text {
   flex: 1 1 auto;
   min-width: 0;

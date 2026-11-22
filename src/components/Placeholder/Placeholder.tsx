@@ -8,9 +8,8 @@ import './Placeholder.css'
 
 export type PlaceholderProps = {
   /**
-   * Figma Size — размер кнопок в ряду действий: `l` — 42, телефон; `m` — 34, настольные
-   * экраны. Остальное в вариантах совпадает. Профиль `ui-kit/components/placeholder.md`,
-   * правка кита 17.11.2026.
+   * Figma Size: `mobile` — кнопки 42, `desktop` — кнопки 34.
+   * Старые значения `l` и `m` сохраняют оформление прежних экземпляров.
    */
   size?: PlaceholderSize
   /**
@@ -24,7 +23,7 @@ export type PlaceholderProps = {
   title?: ReactNode
   /** Figma `caption` — пояснение под заголовком. Не передано — строки нет. */
   caption?: ReactNode
-  /** Figma `button-1` — главное действие: `Button` вида `Normal-contrast`; размер ставит ось `size`. */
+  /** Figma `button-1` — главное действие, вид Outlined-action у новых вариантов. */
   button1?: ReactNode
   /** Figma `button-2` — `Button` вида `Flat-secondary`; размер ставит ось `size`. */
   button2?: ReactNode
@@ -54,12 +53,18 @@ export function Placeholder({
 }: PlaceholderProps) {
   const actions = button1 || button2 || button3
 
-  /* Кнопкам ряда размер даёт ось: в ките `Size=L` — кнопки L, `Size=M` — кнопки M. */
-  const sized = (button: ReactNode) =>
-    isValidElement(button) ? cloneElement(button as ReactElement<ButtonProps>, { size }) : button
+  const current = size === 'mobile' || size === 'desktop'
+  const buttonSize = size === 'desktop' || size === 'm' ? 'm' : 'l'
+  const sized = (button: ReactNode, primary = false) =>
+    isValidElement(button)
+      ? cloneElement(button as ReactElement<ButtonProps>, {
+          size: buttonSize,
+          ...(current && primary ? { view: 'outlined-action' } : {}),
+        })
+      : button
 
   return (
-    <div className="w-placeholder">
+    <div className={current ? `w-placeholder w-placeholder_size_${size}` : 'w-placeholder'}>
       {picture ? (
         /*
           Значок декоративный: рядом заголовок, он говорит то же словами. Рамка
@@ -77,7 +82,7 @@ export function Placeholder({
       ) : null}
       {actions ? (
         <div className="w-placeholder__actions">
-          {sized(button1)}
+          {sized(button1, true)}
           {sized(button2)}
           {sized(button3)}
         </div>

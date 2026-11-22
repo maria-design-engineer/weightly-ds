@@ -206,7 +206,7 @@
   .w-button_view_outlined-warning:hover:not([data-disabled]),
   .w-button_view_outlined-danger:hover:not([data-disabled]),
   .w-button_view_outlined-utility:hover:not([data-disabled]),
-  .w-button_view_outlined-action:hover:not([data-disabled]) { background: var(--w-base-generic); }
+  .w-button_view_outlined-action:hover:not([data-disabled]) { background: var(--w-branding-base-selection); }
 
   /* У Flat-secondary наведение меняет и текст: Text/Secondary становится Text/Primary. */
   .w-button_view_flat-secondary:hover:not([data-disabled]) { color: var(--w-text-primary); }
