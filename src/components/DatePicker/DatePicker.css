@@ -1,0 +1,18 @@
+.w-date-picker__trigger {
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--w-xs-radius);
+  background: transparent;
+  color: var(--w-text-secondary);
+  cursor: pointer;
+}
+
+.w-date-picker__trigger:disabled {
+  cursor: default;
+}
+
+.w-date-picker__positioner {
+  z-index: 110;
+}

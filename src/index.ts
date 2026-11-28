@@ -27,6 +27,12 @@ export type { TextInputProps } from './components/TextInput/TextInput'
 export { TEXT_INPUT_SIZES, TEXT_INPUT_VIEWS } from './components/TextInput/constants'
 export type { TextInputSize, TextInputView } from './components/TextInput/constants'
 
+export { Calendar } from './components/Calendar/Calendar'
+export type { CalendarProps } from './components/Calendar/Calendar'
+export { DatePicker } from './components/DatePicker/DatePicker'
+export { datePickerIso } from './components/DatePicker/format'
+export type { DatePickerProps } from './components/DatePicker/DatePicker'
+
 export { Avatar } from './components/Avatar/Avatar'
 export type { AvatarProps } from './components/Avatar/Avatar'
 export {
