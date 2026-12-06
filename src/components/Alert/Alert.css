@@ -63,11 +63,14 @@
 .w-alert_view_filled.w-alert_theme_danger { background: var(--w-base-semantic-danger-light-solid); }
 .w-alert_view_filled.w-alert_theme_utility { background: var(--w-base-semantic-utility-light-solid); }
 
-/* View=Outlined — заливки нет, обводка 1 по теме: мастер, обводка внутрь. */
+/* View=Outlined — обводка 1 по теме. У Warning / Rounded непрозрачный Base/Background. */
 .w-alert_view_outlined.w-alert_theme_normal { border-color: var(--w-base-semantic-neutral-medium-hover); }
 .w-alert_view_outlined.w-alert_theme_info { border-color: var(--w-base-semantic-info-medium-hover); }
 .w-alert_view_outlined.w-alert_theme_success { border-color: var(--w-base-semantic-positive-medium-hover); }
 .w-alert_view_outlined.w-alert_theme_warning { border-color: var(--w-base-semantic-warning-medium-hover); }
+.w-alert_view_outlined.w-alert_theme_warning.w-alert_corners_rounded {
+  background: var(--w-branding-base-background);
+}
 .w-alert_view_outlined.w-alert_theme_danger { border-color: var(--w-base-semantic-danger-medium-hover); }
 .w-alert_view_outlined.w-alert_theme_utility { border-color: var(--w-base-semantic-utility-medium-hover); }
 
