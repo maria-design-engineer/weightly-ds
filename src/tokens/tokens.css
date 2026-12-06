@@ -278,6 +278,7 @@
   --w-line-positive: rgba(50, 186, 118, 0.8);
   --w-line-warning: #e9ae56;
   --w-line-danger: rgba(229, 72, 77, 0.8);
+  --w-line-danger-subtle: rgba(229, 72, 77, 0.4);
   --w-line-light: rgba(255, 255, 255, 0.5);
   --w-line-utility: rgba(143, 82, 204, 0.8);
   --w-line-focus: #fd9f80;
@@ -439,6 +440,7 @@
   --w-line-positive: rgba(77, 176, 155, 0.8);
   --w-line-warning: rgba(255, 190, 92, 0.8);
   --w-line-danger: rgba(229, 50, 93, 0.8);
+  --w-line-danger-subtle: rgba(229, 50, 93, 0.4);
   --w-line-light: rgba(255, 255, 255, 0.5);
   --w-line-utility: rgba(143, 82, 204, 0.8);
   --w-line-focus: #a54527;
@@ -598,6 +600,7 @@
   --w-line-positive: rgba(50, 186, 118, 0.8);
   --w-line-warning: #e9ae56;
   --w-line-danger: rgba(255, 0, 61, 0.8);
+  --w-line-danger-subtle: var(--w-line-danger);
   --w-line-light: rgba(255, 255, 255, 0.5);
   --w-line-utility: rgba(143, 82, 204, 0.8);
   --w-line-focus: #fd9f80;
@@ -757,6 +760,7 @@
   --w-line-positive: #4db09b;
   --w-line-warning: #ffbe5c;
   --w-line-danger: #e5325d;
+  --w-line-danger-subtle: var(--w-line-danger);
   --w-line-light: rgba(255, 255, 255, 0.5);
   --w-line-utility: #8f52cc;
   --w-line-focus: #a54527;

@@ -1,4 +1,4 @@
-import type { MouseEventHandler, ReactNode } from 'react'
+import type { ComponentPropsWithRef, MouseEventHandler, ReactNode } from 'react'
 
 import { Button as BaseButton } from '@base-ui/react/button'
 
@@ -6,7 +6,7 @@ import type { ButtonSize, ButtonView } from './constants'
 import '../focus.css'
 import './Button.css'
 
-export type ButtonProps = {
+export type ButtonProps = Omit<ComponentPropsWithRef<'button'>, 'color' | 'content' | 'size'> & {
   /** Figma View — 21 значение. Продукт берёт primary, primary-brand, secondary. */
   view?: ButtonView
   /** Figma Size */
@@ -61,6 +61,8 @@ export function Button({
   onClick,
   ariaLabel,
   type,
+  className: providedClassName,
+  ...buttonProps
 }: ButtonProps) {
   /*
    * Содержимого нет — это и `undefined`, и `null`, и `false`, и пустая строка:
@@ -72,6 +74,7 @@ export function Button({
 
   const className = [
     'w-button',
+    providedClassName,
     `w-button_view_${view}`,
     `w-button_size_${size}`,
     iconOnly ? 'w-button_icon-only' : '',
@@ -83,12 +86,13 @@ export function Button({
 
   return (
     <BaseButton
+      {...buttonProps}
       className={className}
       type={type}
       // Загрузка не принимает второе нажатие: своё решение, в ките такого правила нет.
       disabled={disabled || loading}
       onClick={onClick}
-      aria-label={ariaLabel}
+      aria-label={ariaLabel ?? buttonProps['aria-label']}
       aria-busy={loading || undefined}
       aria-pressed={pressed}
     >

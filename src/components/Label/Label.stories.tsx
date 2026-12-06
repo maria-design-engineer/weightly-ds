@@ -4,7 +4,7 @@ import { Person } from '@gravity-ui/icons'
 
 import { Icon } from '../Icon/Icon'
 import { Cell, Row } from '../story-layout'
-import { LABEL_SIZES, LABEL_THEMES } from './constants'
+import { LABEL_SIZES, LABEL_THEMES, LABEL_VIEWS } from './constants'
 import { Label } from './Label'
 
 const PERSON_ICON = <Icon data={Person} size={14} />
@@ -13,6 +13,7 @@ const meta = {
   title: 'Components/Label',
   component: Label,
   argTypes: {
+    view: { control: 'inline-radio', options: LABEL_VIEWS },
     size: { control: 'inline-radio', options: LABEL_SIZES },
     theme: { control: 'select', options: LABEL_THEMES },
     content: { control: 'text' },
@@ -68,6 +69,18 @@ export const WithValue: Story = {
       <Cell label="Icon only" width={100}>
         <Label {...args} content={undefined} icon={PERSON_ICON} />
       </Cell>
+    </Row>
+  ),
+}
+
+export const Views: Story = {
+  render: (args) => (
+    <Row>
+      {LABEL_THEMES.map((theme) => (
+        <Cell key={theme} label={theme} width={110}>
+          {LABEL_VIEWS.map((view) => <Label key={view} {...args} theme={theme} view={view} />)}
+        </Cell>
+      ))}
     </Row>
   ),
 }

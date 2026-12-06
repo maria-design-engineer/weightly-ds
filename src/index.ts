@@ -57,8 +57,8 @@ export type { ComboboxProps } from './components/Combobox/Combobox'
 
 export { Label } from './components/Label/Label'
 export type { LabelProps } from './components/Label/Label'
-export { LABEL_SIZES, LABEL_THEMES } from './components/Label/constants'
-export type { LabelSize, LabelTheme } from './components/Label/constants'
+export { LABEL_SIZES, LABEL_THEMES, LABEL_VIEWS } from './components/Label/constants'
+export type { LabelSize, LabelTheme, LabelView } from './components/Label/constants'
 
 export { TextArea } from './components/TextArea/TextArea'
 export type { TextAreaProps } from './components/TextArea/TextArea'
@@ -323,3 +323,6 @@ export type { GridProps } from './components/Grid/Grid'
 
 export { PageTop } from './components/PageTop/PageTop'
 export type { PageTopProps } from './components/PageTop/PageTop'
+
+export { Tooltip } from './components/Tooltip/Tooltip'
+export type { TooltipProps } from './components/Tooltip/Tooltip'

@@ -15,3 +15,6 @@ export const LABEL_THEMES = [
 
 export type LabelSize = (typeof LABEL_SIZES)[number]
 export type LabelTheme = (typeof LABEL_THEMES)[number]
+
+export const LABEL_VIEWS = ['tint', 'outlined'] as const
+export type LabelView = (typeof LABEL_VIEWS)[number]

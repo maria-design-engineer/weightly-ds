@@ -1,0 +1,17 @@
+.w-tooltip-positioner {
+  z-index: 20;
+}
+
+.w-tooltip {
+  box-sizing: border-box;
+  max-width: min(360px, var(--available-width));
+  max-height: min(368px, var(--available-height));
+  overflow: hidden;
+  padding: var(--w-g-spacing-1) var(--w-g-spacing-2);
+  border-radius: var(--w-xl-radius);
+  background: var(--w-base-float-float-bg);
+  box-shadow: var(--w-card-shadow-card-new);
+  color: var(--w-text-complementary);
+  font: var(--w-style-text-body-3);
+  overflow-wrap: anywhere;
+}

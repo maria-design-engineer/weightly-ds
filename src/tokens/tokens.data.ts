@@ -126,6 +126,7 @@ export const COLOR_TOKENS: ColorToken[] = [
   { kit: 'Line/Positive', name: '--w-line-positive', values: ['rgba(50, 186, 118, 0.8)', 'rgba(77, 176, 155, 0.8)', 'rgba(50, 186, 118, 0.8)', '#4db09b'] },
   { kit: 'Line/Warning', name: '--w-line-warning', values: ['#e9ae56', 'rgba(255, 190, 92, 0.8)', '#e9ae56', '#ffbe5c'] },
   { kit: 'Line/Danger', name: '--w-line-danger', values: ['rgba(229, 72, 77, 0.8)', 'rgba(229, 50, 93, 0.8)', 'rgba(255, 0, 61, 0.8)', '#e5325d'] },
+  { kit: 'Line/Danger Subtle', name: '--w-line-danger-subtle', values: ['rgba(229, 72, 77, 0.4)', 'rgba(229, 50, 93, 0.4)', 'rgba(255, 0, 61, 0.8)', '#e5325d'] },
   { kit: 'Line/Light', name: '--w-line-light', values: ['rgba(255, 255, 255, 0.5)', 'rgba(255, 255, 255, 0.5)', 'rgba(255, 255, 255, 0.5)', 'rgba(255, 255, 255, 0.5)'] },
   { kit: 'Line/Utility', name: '--w-line-utility', values: ['rgba(143, 82, 204, 0.8)', 'rgba(143, 82, 204, 0.8)', 'rgba(143, 82, 204, 0.8)', '#8f52cc'] },
   { kit: 'Line/Focus', name: '--w-line-focus', values: ['#fd9f80', '#a54527', '#fd9f80', '#a54527'] },
