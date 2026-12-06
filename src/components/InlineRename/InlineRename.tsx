@@ -80,7 +80,7 @@ export function InlineRename({
       <TextInput size="m" value={value} onValueChange={onValueChange} errorMessage={errorMessage} ariaLabel={ariaLabel} autoComplete="off" />
       <div className="w-inline-rename__actions">
         <Button view="flat-danger" size="m" ariaLabel={cancelLabel} startIcon={<Icon data={Xmark} size={12} />} onClick={onCancel} />
-        <Button view="primary" size="m" ariaLabel={saveLabel} startIcon={<Icon data={Check} size={12} />} disabled={empty} loading={saving} onClick={onSave} />
+        <Button view="primary-brand" size="m" ariaLabel={saveLabel} startIcon={<Icon data={Check} size={12} />} disabled={empty} loading={saving} onClick={onSave} />
       </div>
     </div>
   )
