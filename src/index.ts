@@ -326,3 +326,6 @@ export type { PageTopProps } from './components/PageTop/PageTop'
 
 export { Tooltip } from './components/Tooltip/Tooltip'
 export type { TooltipProps } from './components/Tooltip/Tooltip'
+
+export { Scrollbar } from './components/Scrollbar/Scrollbar'
+export type { ScrollbarProps } from './components/Scrollbar/Scrollbar'

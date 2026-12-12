@@ -1,0 +1,43 @@
+.w-scrollbar {
+  --w-scrollbar-size: calc((var(--w-g-spacing-1) + var(--w-g-spacing-2)) / 2);
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+}
+
+.w-scrollbar__track {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  opacity: 0;
+  pointer-events: none;
+  touch-action: none;
+}
+
+.w-scrollbar:hover > .w-scrollbar__track,
+.w-scrollbar:focus-within > .w-scrollbar__track,
+.w-scrollbar:active > .w-scrollbar__track,
+.w-scrollbar[data-scrolling] > .w-scrollbar__track {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.w-scrollbar__track_vertical {
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: var(--w-scrollbar-size);
+}
+
+.w-scrollbar__track_horizontal {
+  inset-inline: 0;
+  inset-block-end: 0;
+  height: var(--w-scrollbar-size);
+}
+
+.w-scrollbar__thumb {
+  width: var(--scroll-area-thumb-width, 100%);
+  height: var(--scroll-area-thumb-height, 100%);
+  border-radius: calc(var(--w-scrollbar-size) / 2);
+  background: var(--w-misc-scroll-handle);
+}
