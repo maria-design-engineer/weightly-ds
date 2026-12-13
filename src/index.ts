@@ -197,6 +197,7 @@ export { EXERCISE_CARD_STATES, EXERCISE_CARD_TYPES, EXERCISE_CARD_VIEWS } from '
 export type { ExerciseCardState, ExerciseCardType, ExerciseCardView } from './components/ExerciseCard/constants'
 
 export { Icon } from './components/Icon/Icon'
+export { Archive, ArrowRotateLeft } from '@gravity-ui/icons'
 
 export { Placeholder } from './components/Placeholder/Placeholder'
 export type { PlaceholderProps } from './components/Placeholder/Placeholder'
