@@ -1,10 +1,10 @@
-import { Check, CircleDashed, Minus, Xmark } from '@gravity-ui/icons'
+import { ArrowChevronRight, Check, CircleDashed, Xmark } from '@gravity-ui/icons'
 
 import { Icon } from '../Icon/Icon'
 import type { LiftMarkState } from './constants'
 import './LiftMark.css'
 
-const ICONS = { done: Check, failed: Xmark, skipped: Minus, 'not-started': CircleDashed }
+const ICONS = { done: Check, failed: Xmark, skipped: ArrowChevronRight, 'not-started': CircleDashed }
 
 const TITLES = {
   done: 'Подъём выполнен',
@@ -18,7 +18,7 @@ export type LiftMarkProps = {
   state?: LiftMarkState
 }
 
-/** Отметка одного подъёма: галка, крест, прочерк или пунктирный круг. Подход и подъём — разные вещи. */
+/** Отметка одного подъёма: галка, крест, двойная стрелка или пунктирный круг. Подход и подъём — разные вещи. */
 export function LiftMark({ state = 'done' }: LiftMarkProps) {
   return (
     <span className={`w-lift-mark w-lift-mark_state_${state}`} role="img" aria-label={TITLES[state]}>

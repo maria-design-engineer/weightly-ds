@@ -1,5 +1,5 @@
 /**
- * Ось State кита — 4 значения: done ✓ успешно, failed ✕ неуспешно, skipped — пропущено,
+ * Ось State кита — 4 значения: done ✓ успешно, failed ✕ неуспешно, skipped » пропущено,
  * not-started ◌ не начато. Последнее заведено правкой кита 14.09.2026 — в ките оно
  * зовётся `not started`, значок `circle-dashed`, цвет Text/Secondary.
  */
